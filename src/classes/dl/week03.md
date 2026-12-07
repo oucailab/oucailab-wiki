@@ -5,20 +5,15 @@
 
 # 1、论⽂阅读与视频学习
 
-## 1.1 MobileNet V1 & V2 
+## 1.1 MobileNet V1 
 
-- MobileNet_V1_V2⽹络讲解 https://www.bilibili.com/video/BV1yE411p7L7/
-- Pytorch搭建MobileNetV2⽹络 （有余⼒的同学可学习代码）https://www.bilibili.com/video/BV1qE411T7qZ/
-
-## 1.2 MobileNet V3 
-
-- MobileNet_V3⽹络讲解 https://www.bilibili.com/video/BV1GK4y1p7uE/
-- Pytorch搭建MobileNetV3⽹络 （有余⼒的同学可学习代码） https://www.bilibili.com/video/BV1zT4y1P7pd/
+- MobileNet_V1⽹络讲解 https://www.bilibili.com/video/BV1yE411p7L7/ （这个视频还会讲解V2，大家只看V1即可）
+- Pytorch搭建MobileNetV1⽹络 （可以让豆包给你生成代码，学习下）
 
 ## 1.3 ShuffleNet
 
 - ShuffleNet ⽹络讲解 （ShuffleNetV1掌握就可以了，V2稍微了解下就好） https://www.bilibili.com/video/BV15y4y1Y7SY/
-- 弄清楚 Channel 的 shuffle 是如何⽤代码实现的
+- 弄清楚 Channel 的 shuffle 是如何⽤代码实现的 （可以让豆包给你生成代码，学习下）
 
 ## 1.4 SENet & CBAM
 
