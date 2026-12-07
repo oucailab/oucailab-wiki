@@ -17,7 +17,9 @@
 
 ## 1.4 SENet & CBAM
 
-阅读Momenta公司的《ImageNet2017冠军模型-SENet详解》（[访问链接](https://cloud.tencent.com/developer/article/1052599)），掌握SENet的基本原理。同时，学习SENet的示例代码（[实验指导链接](https://gitee.com/gaopursuit/ouc-dl/blob/master/lab/week04_SENet_CIFAR10.ipynb)），数据加载和训练的代码可以参考ResNet（[访问链接](https://gitee.com/gaopursuit/ouc-dl/blob/master/lab/week04_Resnet_CIFAR10.ipynb)）
+- 阅读Momenta公司的《ImageNet2017冠军模型-SENet详解》（[访问链接](https://cloud.tencent.com/developer/article/1052599)），掌握SENet的基本原理。
+- 同时，学习SENet的代码（让豆包给你生成代码，学习下）
+- 
 
 # 2、代码作业
 
