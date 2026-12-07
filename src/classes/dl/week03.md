@@ -1,6 +1,4 @@
-# 第3周：MobileNet_ShuffleNet
-
-<br>
+# 轻量化网络
 
 ## 引言
 
@@ -8,6 +6,8 @@
 > 
 > 本周学习内容包括：MobileNet, ShuffleNet, SENet。
 >
+
+<br>
 
 # 1、论⽂阅读与视频学习
 
