@@ -41,7 +41,7 @@
 | ------ | ---------------------- | -------------------------------------------------- | ------------- |
 | 第一章 | 深度学习基础           | 【 [链接](https://oucai.club/classes/dl/week01) 】 | 2026年11月3日 |
 | 第二章 | 卷积神经网络           | 【 [链接](https://oucai.club/classes/dl/week02) 】 | 2026年11月17日 |
-| 第三章 | MobileNet & ShuffleNet | 【 链接 】                                         |               |
+| 第三章 | MobileNet & ShuffleNet | 【 [链接](https://oucai.club/classes/dl/week03) 】|2026年12月7日|
 | 第四章 | ViT & Swin Transformer | 【 链接 】                                         |               |
 
 完成上述大纲后，可以联系老师学习感兴趣的内容。
