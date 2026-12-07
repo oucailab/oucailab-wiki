@@ -2,10 +2,11 @@
 
 ## 引言
 
+>  
 > **更新时间：2026年12月7日**
 > 
 > 本周学习内容包括：MobileNet, ShuffleNet, SENet。
->
+>  
 
 <br>
 
@@ -26,10 +27,13 @@
 - 阅读Momenta公司的《ImageNet2017冠军模型-SENet详解》（[访问链接](https://cloud.tencent.com/developer/article/1052599)），掌握SENet的基本原理。
 - 同时，学习SENet的代码（让豆包给你生成代码，学习下）
 
+<br>
 
 # 2、代码作业
 
 使用 LeNet5 进行MNIST数据集分类，观察性能。然后使用SE模块，看性能是否有所提升。
+
+<br>
 
 # 3、思考题
 
