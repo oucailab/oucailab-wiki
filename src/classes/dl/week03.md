@@ -1,7 +1,13 @@
 # 第3周：MobileNet_ShuffleNet
 
-
 <br>
+
+## 引言
+
+> **更新时间：2026年12月7日**
+> 
+> 本周学习内容包括：MobileNet, ShuffleNet, SENet。
+>
 
 # 1、论⽂阅读与视频学习
 
@@ -15,7 +21,7 @@
 - ShuffleNet ⽹络讲解 （ShuffleNetV1掌握就可以了，V2稍微了解下就好） https://www.bilibili.com/video/BV15y4y1Y7SY/
 - 弄清楚 Channel 的 shuffle 是如何⽤代码实现的 （可以让豆包给你生成代码，学习下）
 
-## 1.3 SENet & CBAM
+## 1.3 SENet
 
 - 阅读Momenta公司的《ImageNet2017冠军模型-SENet详解》（[访问链接](https://cloud.tencent.com/developer/article/1052599)），掌握SENet的基本原理。
 - 同时，学习SENet的代码（让豆包给你生成代码，学习下）
