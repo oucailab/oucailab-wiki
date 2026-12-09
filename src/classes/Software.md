@@ -62,7 +62,7 @@
 | 实验7  | 【Alpha 2/4】项目冲刺 | 【 [链接](https://oucai.club/classes/se/lab07) 】 |第10周|
 | 实验8  | 【Alpha 3/4】项目冲刺 | 【 [链接](https://oucai.club/classes/se/lab08) 】 |第11周|
 | 实验9  | 【Alpha 4/4】项目冲刺 | 【 [链接](https://oucai.club/classes/se/lab09) 】 |第12周|
-| 实验10  | 项目冲刺 | [链接](https://oucai.club/classes/se/lab10) |第13周|
+| 实验10  | 项目冲刺 | 【 [链接](https://oucai.club/classes/se/lab10)  】 |第13周|
 
 <br>
 
