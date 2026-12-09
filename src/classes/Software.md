@@ -51,15 +51,18 @@
 
 # 🔥 3、实验课任务
 
-| 周次   | 教学内容 | 资料 |
-| ------ | ----- | ----- |
-| 实验1  | 热身运动                   | 【 [链接](https://oucai.club/classes/se/lab01) 】|
-| 实验2  | 深度学习基础               | 【 [链接](https://oucai.club/classes/se/lab02) 】|
-| 实验3  | 卷积神经网络               | 【 [链接](https://oucai.club/classes/se/lab03) 】|
-| 实验4  | MobileNet & ShuffleNet    | 【 [链接](https://oucai.club/classes/se/lab04) 】|
-| 实验5  | ViT & Swin Transformer | 【 [链接](https://oucai.club/classes/se/lab05) 】|
-| 实验6  |【Alpha 1/3】项目Alpha冲刺  | [链接](https://oucai.club/classes/se/lab05) |
-| 实验7  | 【Alpha 2/3】项目Alpha冲刺 | |
+| 周次   | 教学内容 | 资料 |周次|
+| ------ | ----- | ----- | -----|
+| 实验1  | 热身运动                   | 【 [链接](https://oucai.club/classes/se/lab01) 】|第1周|
+| 实验2  | 深度学习基础               | 【 [链接](https://oucai.club/classes/se/lab02) 】|第2周|
+| 实验3  | 卷积神经网络               | 【 [链接](https://oucai.club/classes/se/lab03) 】|第3周|
+| 实验4  | MobileNet & ShuffleNet    | 【 [链接](https://oucai.club/classes/se/lab04) 】|第4周|
+| 实验5  | ViT & Swin Transformer | 【 [链接](https://oucai.club/classes/se/lab05) 】|第5周|
+| 实验6  |【Alpha 1/4】项目冲刺  | [链接](https://oucai.club/classes/se/lab06) |第9周|
+| 实验7  | 【Alpha 2/4】项目冲刺 | [链接](https://oucai.club/classes/se/lab07) |第10周|
+| 实验8  | 【Alpha 3/4】项目冲刺 | [链接](https://oucai.club/classes/se/lab08) |第11周|
+| 实验9  | 【Alpha 4/4】项目冲刺 | [链接](https://oucai.club/classes/se/lab09) |第12周|
+| 实验10  | 项目冲刺 | [链接](https://oucai.club/classes/se/lab10) |第13周|
 
 <br>
 
